@@ -1,24 +1,27 @@
-# ESP-Brookesia Application Demo
+# ESP-Brookesia phone
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-This project runs an ESP-Brookesia LVGL application shell with the bundled
-calculator, drawing, and music-player applications. `components/apps` is
-first-party demo functionality; `components/bsp_extra` is product-specific
-board/audio glue. Generated `managed_components/` content is intentionally not
-committed.
+## What It Does
 
-Direct dependencies are fixed to ESP-Brookesia 0.4.2, LVGL 8.4.0,
-`esp_lvgl_port` 2.8.0~1, the Waveshare BSP 2.0.0, and the audio/file helpers
-listed in the component manifests. ESP-IDF must satisfy the BSP requirement
-(`>=5.3`). CI builds v6.1.1 and packages the generated dependency
-lock with successful artifacts.
+Run the 480 × 480 phone interface with a calculator, drawing pad, music player, Simple Conf and SquareLine apps.
 
-This version set preserves the currently tested ESP-Brookesia 0.4.2/LVGL 8
-application API and the product-specific `bsp_extra` board/audio contract.
-Revisit it only after candidate versions build with ESP-IDF v6.1.1
-and the schematic-backed configuration is rechecked; physical validation
-remains separate.
+## Hardware Required
 
-Set the target to `esp32s3`; runtime storage, touch, audio, and UI behavior still
-require physical-board validation.
+ESP32-S3-Touch-LCD-4B and a USB data cable. Connect a compatible speaker for audio output.
+
+## How to Run
+
+Activate ESP-IDF v6.1.1 and run the following command in this directory.
+
+```bash
+idf.py set-target esp32s3 build flash monitor
+```
+
+## Expected Result
+
+Tap icons to launch apps. Try a calculation, draw a stroke or select a track from the on-board file system.
+
+## Troubleshooting
+
+Use the full flash command to include the SPIFFS music files. ESP-Brookesia 0.5.0 requires LVGL 9.2.x, so keep the pinned 9.2.2 and `esp_lvgl_port` 2.9.3 together.
