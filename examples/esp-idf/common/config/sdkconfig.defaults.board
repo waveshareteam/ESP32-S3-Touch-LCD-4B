@@ -1,0 +1,2 @@
+# The phone, tilt and spectrum applications used 32-byte cache lines.
+CONFIG_ESP32S3_DATA_CACHE_LINE_32B=y

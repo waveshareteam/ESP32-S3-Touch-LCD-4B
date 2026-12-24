@@ -6,13 +6,13 @@
 
 | 资源 | 状态 |
 | --- | --- |
-| [原理图 PDF](schematics/ESP32-S3-Touch-LCD-4B.pdf) | 从产品 Wiki 导入的官方两页 PDF |
+| [原理图 PDF](schematic/ESP32-S3-Touch-LCD-4B.pdf) | 从产品 Wiki 导入的官方两页 PDF |
 | [引脚审计](pin-audit_ZH.md) | 当前示例引脚已与 PDF 和托管 BSP 交叉核对 |
 | 可编辑原理图源文件 | 同步的 Wiki 资源未提供 |
 | PCB/BOM/生产文件 | 同步的 Wiki 资源未提供 |
 
 PDF 包含电路原理图和元件布局/板框页，校验值见
-[schematics/checksums.sha256](schematics/checksums.sha256)，来源见
+[schematic/checksums.sha256](schematic/checksums.sha256)，来源见
 [Wiki 资源清单](../docs/wiki-resources_ZH.md)。
 
 当前示例引脚已与原理图和托管 BSP 交叉核对，但 PDF 没有硬件修订标识，仓库没有可编辑

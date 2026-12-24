@@ -1,0 +1,5 @@
+# The original IDF examples let the driver allocate the interrupt priority.
+peripherals:
+  - name: i2c_master
+    config:
+      intr_priority: 0

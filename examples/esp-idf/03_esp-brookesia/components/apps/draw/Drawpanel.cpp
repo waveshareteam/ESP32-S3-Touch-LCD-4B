@@ -1,7 +1,7 @@
 #include "Drawpanel.hpp"
 #include "lvgl.h"
 
-LV_IMG_DECLARE(img_app_drawpanel);
+LV_IMAGE_DECLARE(img_app_drawpanel);
 
 Drawpanel::Drawpanel() : ESP_Brookesia_PhoneApp("Drawpanel", &img_app_drawpanel, true)
 {
@@ -17,7 +17,7 @@ bool Drawpanel::run(void)
     int _width = area.x2 - area.x1;
     int _height = area.y2 - area.y1;
 
-    panel_obj = lv_obj_create(lv_scr_act());
+    panel_obj = lv_obj_create(lv_screen_active());
     lv_obj_set_size(panel_obj, _width, _height);
     lv_obj_align(panel_obj, LV_ALIGN_TOP_LEFT, 0, 0);
 
@@ -29,9 +29,9 @@ bool Drawpanel::run(void)
 
     lv_obj_add_event_cb(panel_obj, touch_event_cb, LV_EVENT_PRESSING, this);
 
-    lv_obj_clear_flag(lv_scr_act(), LV_OBJ_FLAG_SCROLLABLE);
-    lv_obj_clear_flag(lv_scr_act(), LV_OBJ_FLAG_SCROLL_CHAIN_HOR);
-    lv_obj_clear_flag(lv_scr_act(), LV_OBJ_FLAG_SCROLL_CHAIN_VER);
+    lv_obj_remove_flag(lv_screen_active(), LV_OBJ_FLAG_SCROLLABLE);
+    lv_obj_remove_flag(lv_screen_active(), LV_OBJ_FLAG_SCROLL_CHAIN_HOR);
+    lv_obj_remove_flag(lv_screen_active(), LV_OBJ_FLAG_SCROLL_CHAIN_VER);
 
     return true;
 }
@@ -63,7 +63,7 @@ bool Drawpanel::init(void)
 void Drawpanel::touch_event_cb(lv_event_t *e)
 {
     Drawpanel *app = (Drawpanel *)lv_event_get_user_data(e);
-    lv_indev_t *indev = lv_indev_get_act();
+    lv_indev_t *indev = lv_indev_active();
     lv_point_t point;
 
     if ((app == nullptr) || (app->panel_obj == nullptr) || (indev == nullptr)) {
@@ -73,7 +73,7 @@ void Drawpanel::touch_event_cb(lv_event_t *e)
     lv_indev_get_point(indev, &point);
 
     if (app->dot_count == MAX_DOTS) {
-        lv_obj_del(app->dots[app->next_dot]);
+        lv_obj_delete(app->dots[app->next_dot]);
     } else {
         app->dot_count++;
     }

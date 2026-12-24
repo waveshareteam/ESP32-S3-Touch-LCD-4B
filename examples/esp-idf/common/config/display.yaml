@@ -1,0 +1,12 @@
+# Configure the active-low backlight before resetting touch and starting RGB.
+# Full brightness was a constant low, without a one-tick PWM pulse.
+devices:
+  - name: display_lcd
+    depends_on: [lcd_brightness, gpio_expander]
+  - name: lcd_brightness
+    config:
+      default_percent: 0
+peripherals:
+  - name: ledc_backlight
+    config:
+      output_invert: false

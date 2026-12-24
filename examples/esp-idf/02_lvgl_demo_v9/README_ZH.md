@@ -1,15 +1,29 @@
-# LVGL v9 显示与触摸示例
+# LVGL 9 控件
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-本 ESP32-S3 工程通过官方 Waveshare 板级组件驱动 480 × 480 ST7701 RGB 显示和 GT911
-触摸。`main/idf_component.yml` 固定 `waveshare/esp32_s3_touch_lcd_4b` 2.0.0 与
-LVGL 9.5.0。
+## 功能
 
-这些版本固定用于保留当前已测试的 Waveshare 板卡/显示/触摸与 LVGL 9 API 契约。仅当
-候选版本能在 ESP-IDF v5.5.5 和 v6.0.2 上构建，且已重新核对原理图支持的配置时，才
-重新评估版本组合；实物验证仍是独立步骤。
+在 ST7701 RGB 屏幕上运行 LVGL 9.5.0 控件演示，使用 GT911 读取触摸输入。
 
-将目标设为 `esp32s3` 后使用标准 ESP-IDF 构建/烧录流程。CI 使用 ESP-IDF v5.5.5 和
-v6.0.2 编译并打包成功输出，但编译结果不能代替指定硬件修订上的显示触摸实测；参见
-[引脚审计](../../../hardware/pin-audit_ZH.md)。
+## 硬件需求
+
+ESP32-S3-Touch-LCD-4B 开发板和 USB 数据线。
+
+## 怎么运行
+
+激活 ESP-IDF v6.1.1，保留同级的 [common](../common/) 目录。在本目录执行以下命令选择 4B 板卡并构建示例。
+
+```bash
+python -m pip install --upgrade esp-bmgr-assist
+idf.py bmgr -b esp32_s3_touch_lcd_4b
+idf.py set-target esp32s3 build flash monitor
+```
+
+## 预期现象
+
+轻触标签页可以切换界面，拖动滑块可以调整数值。
+
+## 常见问题
+
+入口调用 `lv_demo_widgets()`，默认不运行性能测试或音乐演示。

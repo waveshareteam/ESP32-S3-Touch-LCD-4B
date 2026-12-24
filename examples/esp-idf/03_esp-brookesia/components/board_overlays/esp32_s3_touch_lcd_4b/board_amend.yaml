@@ -1,0 +1,5 @@
+apply:
+  - ../../../../common/config/i2c.yaml
+  - ../../../../common/config/display.yaml
+  - ../../../../common/config/audio.yaml
+  - ../../../../common/config/sdkconfig.defaults.board

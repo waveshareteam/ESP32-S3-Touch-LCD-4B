@@ -3,6 +3,7 @@ build/
 build-*/
 sdkconfig
 sdkconfig.old
+**/components/gen_bmgr_codes/
 
 managed_components/
 dependencies.lock
@@ -19,8 +20,8 @@ dependencies.lock
 
 # Generated firmware packages and downloads
 release-artifacts/
-releases/dist/
-releases/downloads/
+release-dist/
+release-downloads/
 
 # Editors and operating systems
 .DS_Store
@@ -31,7 +32,17 @@ Thumbs.db
 *.swo
 
 # Test and tooling caches
-.codex/pdf-preview-cache/
 .pytest_cache/
 __pycache__/
 *.py[cod]
+
+# Local editor and assistant state
+.claude/
+.cursor/
+.codex/
+.gemini/
+.windsurf/
+.continue/
+.roo/
+.cline/
+.aider*

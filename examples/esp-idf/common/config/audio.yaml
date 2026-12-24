@@ -1,0 +1,11 @@
+# Start both channels with the original idle clocks. The codec opens at
+# 16 kHz stereo and the music player subsequently selects the track format.
+peripherals:
+  - name: i2s_audio_out
+    config:
+      sample_rate_hz: 22050
+      slot_mode: I2S_SLOT_MODE_MONO
+  - name: i2s_audio_in
+    config:
+      sample_rate_hz: 22050
+      slot_mode: I2S_SLOT_MODE_MONO
