@@ -1,44 +1,27 @@
-# Immersive Block Example
+# Tilt-controlled blocks
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-This ESP32-S3 example uses the QMI8658 accelerometer and LVGL to move colored
-shapes on the ESP32-S3-Touch-LCD-4B display as the board is tilted. At startup,
-keep the board level while the sensor calibration runs. The BOOT button can
-request recalibration.
+## What It Does
 
-## Requirements
+Use the QMI8658 accelerometer to move colored shapes across an LVGL 9.5.0 screen.
 
-- ESP32-S3-Touch-LCD-4B
-- ESP-IDF `>=5.5.0`, as declared by `main/idf_component.yml`
-- Waveshare `esp32_s3_touch_lcd_4b` 2.0.0 and `qmi8658` 2.0.0 managed components
-- LVGL 9.5.0
+## Hardware Required
 
-These pins preserve the currently tested Waveshare board, QMI8658 sensor, and
-LVGL 9 display API contract. Revisit the version set only after candidate
-versions build with ESP-IDF v6.1.1 and the schematic-backed
-configuration is rechecked; physical-board validation remains separate.
+ESP32-S3-Touch-LCD-4B and a USB data cable.
 
-CI validates the project with ESP-IDF v6.1.1. Runtime calibration,
-display, and sensor behavior still require physical-board validation.
+## How to Run
 
-## Build
+Activate ESP-IDF v6.1.1 and run the following command in this directory.
 
-After activating a compatible ESP-IDF environment:
-
-```sh
-idf.py set-target esp32s3
-idf.py build
-idf.py -p PORT flash monitor
+```bash
+idf.py set-target esp32s3 build flash monitor
 ```
 
-## Project Files
+## Expected Result
 
-| Path | Purpose |
-| --- | --- |
-| [main/main.c](main/main.c) | Display, calibration, QMI8658 input, and shape movement |
-| [main/idf_component.yml](main/idf_component.yml) | Managed component and IDF version requirements |
-| [sdkconfig.defaults](sdkconfig.defaults) | Project configuration defaults |
+Tilt the board after calibration. The shapes move in response to the tilt.
 
-The generated `sdkconfig`, `sdkconfig.old`, and `.clangd` files from the
-official archive are intentionally not stored in the repository.
+## Troubleshooting
+
+Keep the board still and level at startup. Press BOOT to repeat calibration.
