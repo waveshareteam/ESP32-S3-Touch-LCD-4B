@@ -1,0 +1,5 @@
+# Recalibration uses the falling edge, without the button library's debounce.
+peripherals:
+  - name: gpio_boot
+    config:
+      intr_type: GPIO_INTR_NEGEDGE
