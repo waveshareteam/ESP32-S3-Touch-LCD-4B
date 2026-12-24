@@ -9,7 +9,11 @@
     "core": "3.3.11",
     "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,PSRAM=opi"
   },
+  "board_manager": { "board": "esp32_s3_touch_lcd_4b" },
   "overrides": {
-    "ci_routing": { "ignore_build_patterns": ["firmware/checksums.sha256"] }
+    "ci_routing": {
+      "ignore_build_patterns": ["firmware/checksums.sha256"],
+      "esp_idf_shared_patterns": ["examples/esp-idf/common/**"]
+    }
   }
 }
