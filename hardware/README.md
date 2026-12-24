@@ -9,14 +9,14 @@ mechanical information.
 
 | Resource | Status |
 | --- | --- |
-| [Schematic PDF](schematics/ESP32-S3-Touch-LCD-4B.pdf) | Official two-page PDF imported from the product Wiki |
+| [Schematic PDF](schematic/ESP32-S3-Touch-LCD-4B.pdf) | Official two-page PDF imported from the product Wiki |
 | [Pin audit](pin-audit.md) | Active example pins cross-checked against the PDF and managed BSP |
 | Editable schematic source | Not included in the synchronized Wiki resources |
 | PCB/BOM/manufacturing files | Not included in the synchronized Wiki resources |
 
 The PDF contains an electrical schematic and a
 component-placement/board-outline page. Its checksum is recorded in
-[schematics/checksums.sha256](schematics/checksums.sha256), and provenance is
+[schematic/checksums.sha256](schematic/checksums.sha256), and provenance is
 recorded in [docs/wiki-resources.md](../docs/wiki-resources.md).
 
 ## Validation Boundary

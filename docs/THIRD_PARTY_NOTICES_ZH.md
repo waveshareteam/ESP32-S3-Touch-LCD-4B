@@ -7,7 +7,7 @@
 将其重新许可为仓库级 Apache-2.0。
 
 上游测试、文档构建树、跨平台开发支持、随包库示例和本板未使用器件的数据手册有意
-省略；需要时请使用各库元数据或 README 中的上游链接。
+省略；需要时请使用各库元数据 中的上游链接。
 
 主要导入根包括：
 
@@ -16,7 +16,7 @@
 - `examples/arduino/libraries/SensorLib/`
 - `examples/arduino/libraries/XPowersLib/`
 - `examples/esp-idf/*/components/` 下的本地组件
-- `firmware/ESP32-S3-Touch-LCD-4B-FactoryXiaozhi_250807.bin`
+- `firmware/ESP32-S3-Touch-LCD-4B_FactoryOnly_20250807.bin`
 
 | 导入内容 | 记录版本/来源 | 仓库内许可证证据 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@
 
 ES8311 草图在运行时生成测试音；导入包中没有来源和许可信息的 PCM 录音不再分发。
 ESP-IDF 构建期间下载的托管组件不复制进本仓库；再次分发构建包前，应核对各组件注册表
-元数据和制品中的依赖锁。
+元数据和构建时生成的 dependencies.lock。
 
 转载或修改前请检查各导入根中的许可证和源码头。源码包、同步 Wiki 修订和校验值见
-[资源清单](docs/wiki-resources_ZH.md)。
+[资源清单](wiki-resources_ZH.md)。

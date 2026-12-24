@@ -5,7 +5,7 @@
 ## 范围与证据
 
 本审计覆盖第一方示例当前实际使用的引脚。主要证据为官方两页
-[原理图 PDF](schematics/ESP32-S3-Touch-LCD-4B.pdf) 第 1 页，并与
+[原理图 PDF](schematic/ESP32-S3-Touch-LCD-4B.pdf) 第 1 页，并与
 `examples/arduino/` 的共享板级头文件和八个草图、`examples/esp-idf/` 工程，以及官方
 [`waveshare/esp32_s3_touch_lcd_4b`](https://components.espressif.com/components/waveshare/esp32_s3_touch_lcd_4b)
 托管 BSP 2.0.0 交叉比较。
@@ -41,7 +41,7 @@ TCA9554 转接，不是 ESP32-S3 直连 GPIO。
 | 分辨率 | 480 × 480 |
 
 导入草图传给 `Arduino_ESP32RGBPanel` 的数值和构造顺序原本正确，但行内 R/B 注释相反。
-现在数值与正确颜色名统一定义在 `examples/arduino/libraries/Mylibrary/pin_config.h`。
+现在数值与正确颜色名统一定义在 `examples/arduino/libraries/board_config/pin_config.h`。
 
 ### 音频与其他当前引脚
 

@@ -10,10 +10,10 @@
 
 | 资源 | 仓库路径 | 字节 | SHA-256 |
 | --- | --- | ---: | --- |
-| 原理图 PDF | `hardware/schematics/ESP32-S3-Touch-LCD-4B.pdf` | 2,230,991 | `171d4d3a0041abe183746519dec6f7fa430bb5ae9acea11e02dda10b06014879` |
+| 原理图 PDF | `hardware/schematic/ESP32-S3-Touch-LCD-4B.pdf` | 2,230,991 | `171d4d3a0041abe183746519dec6f7fa430bb5ae9acea11e02dda10b06014879` |
 | Demo 源码包 | 已导入 `examples/` 和 `firmware/`，原 ZIP 不提交 | 153,244,726 | `a9025815a1e51b81dcdc1936271c5bab528bfc7ea37cd0a790dcb9a81e7e84f` |
-| 出厂固件 | `firmware/ESP32-S3-Touch-LCD-4B-FactoryXiaozhi_250807.bin` | 16,732,160 | `06bc042509e018785b977bdb2e796d8ea555d68c9f22ebe1a64d9dad4f713c1f` |
-| 产品 Wiki 图片 | `docs/assets/wiki/` | 合计 13,503,039 | 保留原文件名 |
+| 出厂固件 | `firmware/ESP32-S3-Touch-LCD-4B_FactoryOnly_20250807.bin` | 16,732,160 | `06bc042509e018785b977bdb2e796d8ea555d68c9f22ebe1a64d9dad4f713c1f` |
+| 产品 Wiki 图片 | `docs/images/wiki/` | 合计 13,503,039 | 保留原文件名 |
 
 官方附件：
 
@@ -45,8 +45,7 @@
 - [ES8311](https://www.waveshare.net/w/upload/6/65/ES8311.DS.pdf)、[GT911](https://www.waveshare.net/w/upload/d/d9/GT911_EN_Datasheet.pdf)、[ES7210](https://www.waveshare.net/w/upload/5/54/ES7210-datasheet.pdf)
 - [Espressif Flash Download Tool](https://dl.espressif.com/public/flash_download_tool.zip)
 
-随 Arduino 库分发的上游许可证、运行源码和与本板有关的数据手册予以保留；库内部示例
-不视为本产品第一方示例。
+Arduino 库保留了运行源码和许可证。随库提供的四份[器件数据手册](datasheets/)已移至文档目录。
 
 ## 校验
 

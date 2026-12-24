@@ -12,7 +12,7 @@ license.
 Upstream test suites, documentation build trees, cross-platform development
 support, bundled-library examples, and datasheets for devices not present on
 this board are intentionally omitted. Use the upstream project links in each
-library's metadata or README when those development resources are needed.
+library's metadata when those development resources are needed.
 
 Important imported roots include:
 
@@ -21,7 +21,7 @@ Important imported roots include:
 - `examples/arduino/libraries/SensorLib/`
 - `examples/arduino/libraries/XPowersLib/`
 - local components under `examples/esp-idf/*/components/`
-- `firmware/ESP32-S3-Touch-LCD-4B-FactoryXiaozhi_250807.bin`
+- `firmware/ESP32-S3-Touch-LCD-4B_FactoryOnly_20250807.bin`
 
 | Imported content | Recorded version/source | License evidence in tree |
 | --- | --- | --- |
@@ -36,9 +36,9 @@ Important imported roots include:
 The ES8311 sketch generates its test tone at runtime; the imported PCM recording
 with no source or license metadata is intentionally not redistributed. Managed
 components downloaded during ESP-IDF builds are not vendored here; consult each
-package's Component Registry metadata and artifact dependency lock before
+package's Component Registry metadata and build-generated `dependencies.lock` before
 redistributing a built package.
 
 Review the license files and source headers within each imported root before
 redistribution or modification. The source archive, synchronized Wiki revision,
-and cryptographic hashes are recorded in `docs/wiki-resources.md`.
+and cryptographic hashes are recorded in [Wiki resource manifest](wiki-resources.md).

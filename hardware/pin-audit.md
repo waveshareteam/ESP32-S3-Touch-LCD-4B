@@ -6,7 +6,7 @@
 
 This audit covers the pin definitions actively used by the first-party examples.
 The primary source is page 1 of the official two-page
-[schematic PDF](schematics/ESP32-S3-Touch-LCD-4B.pdf). Values were compared with
+[schematic PDF](schematic/ESP32-S3-Touch-LCD-4B.pdf). Values were compared with
 the Arduino board header and sketches in `examples/arduino/`, the ESP-IDF
 projects in `examples/esp-idf/`, and version 2.0.0 of the official
 [`waveshare/esp32_s3_touch_lcd_4b`](https://components.espressif.com/components/waveshare/esp32_s3_touch_lcd_4b)
@@ -51,7 +51,7 @@ ESP32-S3 GPIOs.
 The imported sketches already passed these values to `Arduino_ESP32RGBPanel`
 in the correct constructor order, but their inline R/B labels were reversed.
 The values and correct color names are now centralized in
-`examples/arduino/libraries/Mylibrary/pin_config.h`.
+`examples/arduino/libraries/board_config/pin_config.h`.
 
 ### Audio and other active pins
 

@@ -12,10 +12,10 @@ retrieved on 2026-07-28.
 
 | Resource | Repository path | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
-| Schematic PDF | `hardware/schematics/ESP32-S3-Touch-LCD-4B.pdf` | 2,230,991 | `171d4d3a0041abe183746519dec6f7fa430bb5ae9acea11e02dda10b06014879` |
+| Schematic PDF | `hardware/schematic/ESP32-S3-Touch-LCD-4B.pdf` | 2,230,991 | `171d4d3a0041abe183746519dec6f7fa430bb5ae9acea11e02dda10b06014879` |
 | Demo source archive | Imported into `examples/` and `firmware/`; archive not committed | 153,244,726 | `a9025815a1e51b81dcdc1936271c5bab528bfc7ea37cd0a790dcb9a81e7e84f` |
-| Factory firmware | `firmware/ESP32-S3-Touch-LCD-4B-FactoryXiaozhi_250807.bin` | 16,732,160 | `06bc042509e018785b977bdb2e796d8ea555d68c9f22ebe1a64d9dad4f713c1f` |
-| Product Wiki images | `docs/assets/wiki/` | 13,503,039 total | Original filenames retained |
+| Factory firmware | `firmware/ESP32-S3-Touch-LCD-4B_FactoryOnly_20250807.bin` | 16,732,160 | `06bc042509e018785b977bdb2e796d8ea555d68c9f22ebe1a64d9dad4f713c1f` |
+| Product Wiki images | `docs/images/wiki/` | 13,503,039 total | Original filenames retained |
 
 Official attachment URLs:
 
@@ -62,9 +62,7 @@ copies to avoid stale duplicates and unclear redistribution terms:
 - [Image2Lcd utility](https://www.waveshare.net/w/upload/b/bd/Image2Lcd2.9.zip)
 - [Espressif Flash Download Tool](https://dl.espressif.com/public/flash_download_tool.zip)
 
-Some bundled Arduino libraries contain their own upstream datasheets, tests,
-examples, and license files. They are retained as part of the official Demo
-bundle, but are not treated as first-party product examples.
+The Arduino libraries retain their runtime sources and licenses. The four bundled [component datasheets](datasheets/) are stored with the documentation.
 
 ## Validation
 
