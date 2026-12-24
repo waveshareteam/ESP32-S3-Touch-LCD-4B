@@ -1,0 +1,61 @@
+name: Build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      examples:
+        description: all, an example directory name, or a repo-relative path
+        default: all
+jobs:
+  build:
+    uses: waveshareteam/esp32-repo-template/.github/workflows/build.yml@v1
+    with:
+      examples: ${{ inputs.examples || 'all' }}
+    permissions:
+      contents: write
+    secrets: inherit
+
+  product-checks:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: waveshareteam/esp32-repo-template
+          ref: v1
+          path: .ci-template
+          persist-credentials: false
+      - name: Check product configuration and documentation
+        run: |
+          python3 -m pip install pytest jsonschema
+          PRODUCT_REPO="$GITHUB_WORKSPACE" python3 -m pytest .ci-template/tests
+      - name: Check Brookesia compiler flags and music resources
+        working-directory: examples/esp-idf/03_esp-brookesia
+        run: |
+          for flag in -Wno-incompatible-pointer-types -Wno-int-conversion; do
+            grep -Fq "\$<\$<COMPILE_LANGUAGE:C>:$flag>" components/apps/CMakeLists.txt
+            ! grep -Fq "\$<\$<COMPILE_LANGUAGE:CXX>:$flag>" components/apps/CMakeLists.txt || exit 1
+          done
+          test -n "$(find spiffs/music -name '*.mp3' -size +0 -print -quit)"
+      - name: Verify product downloads
+        run: |
+          (cd firmware && sha256sum --strict --check checksums.sha256)
+          (cd hardware/schematic && sha256sum --strict --check checksums.sha256)
+      - name: Flag factory firmware changes for review
+        if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [[ -n "$BASE" && ! "$BASE" =~ ^0+$ ]] &&
+             ! git diff --quiet "$BASE" "$HEAD" -- 'firmware/*.bin' firmware/checksums.sha256; then
+            echo "::warning::Factory firmware changed. Review the image and its hardware test results."
+          fi

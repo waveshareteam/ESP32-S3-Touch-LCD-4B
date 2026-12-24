@@ -8,5 +8,8 @@
   "arduino": {
     "core": "3.3.11",
     "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,PSRAM=opi"
+  },
+  "overrides": {
+    "ci_routing": { "ignore_build_patterns": ["firmware/checksums.sha256"] }
   }
 }
