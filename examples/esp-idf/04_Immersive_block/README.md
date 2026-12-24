@@ -16,10 +16,10 @@ request recalibration.
 
 These pins preserve the currently tested Waveshare board, QMI8658 sensor, and
 LVGL 9 display API contract. Revisit the version set only after candidate
-versions build with ESP-IDF v5.5.5 and v6.0.2 and the schematic-backed
+versions build with ESP-IDF v6.1.1 and the schematic-backed
 configuration is rechecked; physical-board validation remains separate.
 
-CI validates the project with ESP-IDF v5.5.5 and v6.0.2. Runtime calibration,
+CI validates the project with ESP-IDF v6.1.1. Runtime calibration,
 display, and sensor behavior still require physical-board validation.
 
 ## Build

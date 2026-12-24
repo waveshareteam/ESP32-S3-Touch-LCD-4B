@@ -9,11 +9,11 @@ public-text hygiene on every push and pull request.
 
 `Build Examples` classifies the changed paths, discovers first-party demos, and
 expands only the affected demos into independent matrix jobs. A full run
-contains one classifier, 18 firmware jobs, and one stable aggregate gate:
+contains one classifier, 13 firmware jobs, and one stable aggregate gate:
 
 | Surface | Versions | Demos | Build jobs |
 | --- | --- | ---: | ---: |
-| ESP-IDF | `v5.5.5`, `v6.0.2` | 5 | 10 |
+| ESP-IDF | `v6.1.1` | 5 | 5 |
 | Arduino-ESP32 | `3.3.11` | 8 | 8 |
 
 ESP-IDF projects are discovered from

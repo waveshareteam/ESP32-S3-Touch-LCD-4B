@@ -131,11 +131,10 @@ toolchains:
 
 | Framework | Toolchain | First-party examples | CI jobs |
 | --- | --- | ---: | ---: |
-| ESP-IDF | v5.5.5 | 5 | 5 |
-| ESP-IDF | v6.0.2 | 5 | 5 |
+| ESP-IDF | v6.1.1 | 5 | 5 |
 | Arduino-ESP32 | 3.3.11 | 8 | 8 |
 
-A full run expands into one classifier job, 18 independent firmware build jobs,
+A full run expands into one classifier job, 13 independent firmware build jobs,
 and one stable aggregate gate. Documentation-only changes run the classifier
 and aggregate gate without scheduling firmware builds. Bundled Arduino library
 examples are intentionally excluded. See

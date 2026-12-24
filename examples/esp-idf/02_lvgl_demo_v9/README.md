@@ -9,10 +9,10 @@ pins `waveshare/esp32_s3_touch_lcd_4b` 2.0.0 and LVGL 9.5.0 in
 
 These pins preserve the currently tested Waveshare board/display/touch and
 LVGL 9 API contract. Revisit the version set only after candidate versions
-build with ESP-IDF v5.5.5 and v6.0.2 and the schematic-backed configuration is
+build with ESP-IDF v6.1.1 and the schematic-backed configuration is
 rechecked; physical-board validation remains separate.
 
 Set the target to `esp32s3` and use the standard ESP-IDF build/flash workflow.
-CI compiles the project with ESP-IDF v5.5.5 and v6.0.2 and packages successful
+CI compiles the project with ESP-IDF v6.1.1 and packages successful
 outputs. The compile result does not replace display/touch testing on a named
 hardware revision; see the [pin audit](../../../hardware/pin-audit.md).

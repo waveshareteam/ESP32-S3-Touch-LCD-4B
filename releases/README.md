@@ -12,15 +12,15 @@ Build an example and package its build directory:
 
 ```bash
 idf.py -C examples/esp-idf/05_Spec_Analyzer \
-  -B build/05_Spec_Analyzer-v6.0.2 \
+  -B build/05_Spec_Analyzer-v6.1.1 \
   set-target esp32s3 build
 
 python3 releases/package_firmware.py \
   --framework esp-idf \
   --project examples/esp-idf/05_Spec_Analyzer \
-  --build-dir build/05_Spec_Analyzer-v6.0.2 \
-  --name ESP32-S3-Touch-LCD-4B-05_Spec_Analyzer-v6.0.2 \
-  --framework-version v6.0.2 \
+  --build-dir build/05_Spec_Analyzer-v6.1.1 \
+  --name ESP32-S3-Touch-LCD-4B-05_Spec_Analyzer-v6.1.1 \
+  --framework-version v6.1.1 \
   --target esp32s3
 ```
 
@@ -81,7 +81,7 @@ the option may be repeated. Use a glob when selecting a family of artifacts:
 
 ```bash
 python3 releases/download_artifacts.py \
-  --pattern "firmware-esp-idf-*v6.0.2" \
+  --pattern "firmware-esp-idf-*v6.1.1" \
   --clean
 ```
 

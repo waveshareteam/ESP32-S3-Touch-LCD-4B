@@ -23,7 +23,7 @@ components were retained from the official archive.
 The imported version numbers describe the source archive, not the maintained
 CI range. The current workflow validates:
 
-- all five ESP-IDF projects with v5.5.5 and v6.0.2;
+- all five ESP-IDF projects with v6.1.1;
 - all eight first-party sketches with Arduino-ESP32 3.3.11; and
 - per-job flashable artifact packaging.
 

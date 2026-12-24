@@ -5,7 +5,7 @@
 These five first-party projects were imported from the official Waveshare Demo
 archive linked in `docs/wiki-resources.md`. The archive directory was named
 `ESP-IDF-v5.4.2`; this is the source baseline. CI currently validates every
-project with ESP-IDF v5.5.5 and v6.0.2.
+project with ESP-IDF v6.1.1.
 
 | Project | Feature |
 | --- | --- |

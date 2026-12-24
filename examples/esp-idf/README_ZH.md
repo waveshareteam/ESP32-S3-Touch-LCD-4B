@@ -3,7 +3,7 @@
 [English](README.md) | [简体中文](README_ZH.md)
 
 五个第一方工程导入自 `docs/wiki-resources_ZH.md` 链接的 Waveshare 官方 Demo。
-`ESP-IDF-v5.4.2` 只表示源码包基线；CI 当前会用 ESP-IDF v5.5.5 和 v6.0.2 验证每个工程。
+`ESP-IDF-v5.4.2` 只表示源码包基线；CI 当前会用 ESP-IDF v6.1.1 验证每个工程。
 
 | 工程 | 功能 |
 | --- | --- |
