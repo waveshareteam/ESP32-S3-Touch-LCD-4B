@@ -31,7 +31,7 @@ Important imported roots include:
 | XPowersLib | 0.3.0, Lewis He | MIT `LICENSE` and package metadata |
 | ES8311 driver in `07_ES8311` | Espressif source headers | Apache-2.0 SPDX headers |
 | ES7210/audio HAL in `08_ES7210` | Espressif source headers | MIT notice in each source/header |
-| Local ESP-IDF `bsp_extra` components | Product demo glue | Apache-2.0 `LICENSE` files |
+| ESP-IDF `common/board_audio` and Brookesia `music_playback` | Audio and player adapters derived from the original demo | Apache-2.0 `LICENSE` files |
 
 The ES8311 sketch generates its test tone at runtime; the imported PCM recording
 with no source or license metadata is intentionally not redistributed. Managed

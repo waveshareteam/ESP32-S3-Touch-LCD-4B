@@ -32,7 +32,7 @@ Build a wall-mounted control panel with touch input, microphones, a speaker conn
 | Power and expansion | AXP2101, USB-C, battery connector and TCA9554 I/O expander |
 | Audio | ES7210 microphone ADC, ES8311 codec and 8 Ω / 2 W speaker connector |
 | Motion and time | QMI8658 six-axis IMU and PCF85063 RTC |
-| ESP-IDF board support | `waveshare/esp32_s3_touch_lcd_4b` 2.0.0 |
+| ESP-IDF board support | [`waveshare/waveshare_boards` 0.4.1](https://components.espressif.com/components/waveshare/waveshare_boards/versions/0.4.1) · `esp32_s3_touch_lcd_4b` |
 
 ## 📦 Quick Start
 

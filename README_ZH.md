@@ -32,7 +32,7 @@
 | 电源与扩展 | AXP2101、USB-C、电池接口和 TCA9554 I/O 扩展器 |
 | 音频 | ES7210 麦克风 ADC、ES8311 编解码器和 8 Ω / 2 W 扬声器接口 |
 | 运动与计时 | QMI8658 六轴惯性传感器和 PCF85063 实时时钟 |
-| ESP-IDF 板级支持 | `waveshare/esp32_s3_touch_lcd_4b` 2.0.0 |
+| ESP-IDF 板级支持 | [`waveshare/waveshare_boards` 0.4.1](https://components.espressif.com/components/waveshare/waveshare_boards/versions/0.4.1) · `esp32_s3_touch_lcd_4b` |
 
 ## 📦 快速开始
 

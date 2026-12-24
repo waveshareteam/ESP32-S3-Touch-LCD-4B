@@ -2,7 +2,15 @@
 
 [English](README.md) | [简体中文](README_ZH.md)
 
-激活 ESP-IDF v6.1.1 后打开下方工程，显示示例使用微雪托管 BSP。
+使用 ESP-IDF v6.1.1 和 `waveshare/waveshare_boards` 0.4.1。请保留完整的 `examples/esp-idf/` 目录，五个示例都依赖 [common](common/) 下的共享配置。
+
+进入示例目录后运行以下命令。选板时会自动应用该示例的配置，并生成 `components/gen_bmgr_codes/`。
+
+```bash
+python -m pip install --upgrade esp-bmgr-assist
+idf.py bmgr -b esp32_s3_touch_lcd_4b
+idf.py set-target esp32s3 build
+```
 
 | 示例 | 主要功能 |
 | --- | --- |

@@ -26,7 +26,7 @@
 | XPowersLib | 0.3.0，Lewis He | MIT `LICENSE` 与包元数据 |
 | `07_ES8311` 驱动 | Espressif 源码头 | Apache-2.0 SPDX 头 |
 | `08_ES7210`/audio HAL | Espressif 源码头 | 每个源码/头文件中的 MIT 通知 |
-| ESP-IDF 本地 `bsp_extra` | 产品示例胶水 | Apache-2.0 `LICENSE` |
+| ESP-IDF `common/board_audio` 和 Brookesia `music_playback` | 改编自原始示例的音频和播放适配代码 | Apache-2.0 `LICENSE` |
 
 ES8311 草图在运行时生成测试音；导入包中没有来源和许可信息的 PCM 录音不再分发。
 ESP-IDF 构建期间下载的托管组件不复制进本仓库；再次分发构建包前，应核对各组件注册表
