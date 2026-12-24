@@ -20,7 +20,7 @@ idf.py set-target esp32s3 build flash monitor
 
 ## 预期现象
 
-串口显示 `Init PMU SUCCESS!`，随后每秒刷新一次电源状态表。
+串口显示 `Init PMU SUCCESS!`，并列出电源轨，随后每秒输出温度、充电状态和电压。
 
 ## 常见问题
 

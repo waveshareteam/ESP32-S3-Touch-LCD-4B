@@ -20,7 +20,7 @@ idf.py set-target esp32s3 build flash monitor
 
 ## Expected Result
 
-After `Init PMU SUCCESS!`, the serial monitor shows a new status table every second.
+After `Init PMU SUCCESS!`, the serial monitor lists the rails, then reports temperature, charging status and voltages every second.
 
 ## Troubleshooting
 
